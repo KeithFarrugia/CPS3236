@@ -1,0 +1,74 @@
+Got 8 processors.
+/cm/shared/apps/sge/current/default/spool/node001/active_jobs/1375991.1/pe_hostfile
+Run: 4 Node 01 Cores 6 Threads
+
+
+---------------------------- 64 Boids Run ----------------------------
+
+
+Number of MPI tasks: 4, My rank: 0
+Number of MPI tasks: 4, My rank: 3
+Number of MPI tasks: 4, My rank: 2
+Number of MPI tasks: 4, My rank: 1
+
+Rank[0]: Simulation completed in 20449 ms.
+
+Rank[1]: Simulation completed in 20349 ms.
+
+Rank[3]: Simulation completed in 20450 ms.
+
+Rank[2]: Simulation completed in 20460 ms.
+
+
+
+--------------------------- 1024 Boids Run ---------------------------
+
+
+Number of MPI tasks: 4, My rank: 0
+Number of MPI tasks: 4, My rank: 3
+Number of MPI tasks: 4, My rank: 2
+Number of MPI tasks: 4, My rank: 1
+
+Rank[0]: Simulation completed in 8713 ms.
+
+Rank[3]: Simulation completed in 8711 ms.
+
+Rank[1]: Simulation completed in 8615 ms.
+
+Rank[2]: Simulation completed in 8718 ms.
+
+
+
+--------------------------- 4096 Boids Run ---------------------------
+
+
+Number of MPI tasks: 4, My rank: 0
+Number of MPI tasks: 4, My rank: 3
+Number of MPI tasks: 4, My rank: 2
+Number of MPI tasks: 4, My rank: 1
+
+Rank[2]: Simulation completed in 18215 ms.
+
+Rank[3]: Simulation completed in 18215 ms.
+
+Rank[1]: Simulation completed in 18118 ms.
+
+Rank[0]: Simulation completed in 18218 ms.
+
+
+
+-------------------------- 16384 Boids Run ---------------------------
+
+
+Number of MPI tasks: 4, My rank: 0
+Number of MPI tasks: 4, My rank: 2
+Number of MPI tasks: 4, My rank: 3
+Number of MPI tasks: 4, My rank: 1
+
+
+Rank[3]: Simulation completed in 60713 ms.
+
+Rank[0]: Simulation completed in 60718 ms.
+
+Rank[2]: Simulation completed in 60713 ms.
+Rank[1]: Simulation completed in 60618 ms.

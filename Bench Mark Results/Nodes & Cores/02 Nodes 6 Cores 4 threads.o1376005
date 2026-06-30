@@ -1,0 +1,170 @@
+Got 12 processors.
+/cm/shared/apps/sge/current/default/spool/node001/active_jobs/1376005.1/pe_hostfile
+Run: 2 Node 6 Cores 4 Threads
+
+
+---------------------------- 64 Boids Run ----------------------------
+
+
+Number of MPI tasks: 12, My rank: 0
+Number of MPI tasks: 12, My rank: 2
+Number of MPI tasks: 12, My rank: 4
+Number of MPI tasks: 12, My rank: 1
+Number of MPI tasks: 12, My rank: 5
+Number of MPI tasks: 12, My rank: 7
+Number of MPI tasks: 12, My rank: 10
+Number of MPI tasks: 12, My rank: 6
+Number of MPI tasks: 12, My rank: 8
+Number of MPI tasks: 12, My rank: 9
+Number of MPI tasks: 12, My rank: 11
+Number of MPI tasks: 12, My rank: 3
+
+Rank[10]: Simulation completed in 4257 ms.
+
+
+Rank[7]: Simulation completed in 4260 ms.
+Rank[9]: Simulation completed in 4259 ms.
+
+Rank[2]: Simulation completed in 4260 ms.
+
+Rank[0]: Simulation completed in 4262 ms.
+
+Rank[1]: Simulation completed in 4261 ms.
+
+Rank[11]: Simulation completed in 4263 ms.
+
+Rank[5]: Simulation completed in 4264 ms.
+
+Rank[6]: Simulation completed in 4263 ms.
+
+Rank[4]: Simulation completed in 4266 ms.
+
+Rank[8]: Simulation completed in 4268 ms.
+
+Rank[3]: Simulation completed in 4271 ms.
+
+
+
+--------------------------- 1024 Boids Run ---------------------------
+
+
+Number of MPI tasks: 12, My rank: 0
+Number of MPI tasks: 12, My rank: 5
+Number of MPI tasks: 12, My rank: 2
+Number of MPI tasks: 12, My rank: 1
+Number of MPI tasks: 12, My rank: 3
+Number of MPI tasks: 12, My rank: 4
+Number of MPI tasks: 12, My rank: 8
+Number of MPI tasks: 12, My rank: 10
+Number of MPI tasks: 12, My rank: 6
+Number of MPI tasks: 12, My rank: 7
+Number of MPI tasks: 12, My rank: 9
+Number of MPI tasks: 12, My rank: 11
+
+Rank[8]: Simulation completed in 6189 ms.
+
+Rank[3]: Simulation completed in 6185 ms.
+
+Rank[4]: Simulation completed in 6195 ms.
+
+Rank[10]: Simulation completed in 6191 ms.
+
+Rank[6]: Simulation completed in 6199 ms.
+
+Rank[11]: Simulation completed in 6196 ms.
+
+
+Rank[0]: Simulation completed in 6201 ms.
+Rank[5]: Simulation completed in 6195 ms.
+
+Rank[9]: Simulation completed in 6198 ms.
+
+Rank[7]: Simulation completed in 6202 ms.
+
+Rank[2]: Simulation completed in 6202 ms.
+
+Rank[1]: Simulation completed in 6207 ms.
+
+
+
+--------------------------- 4096 Boids Run ---------------------------
+
+
+Number of MPI tasks: 12, My rank: 4
+Number of MPI tasks: 12, My rank: 5
+Number of MPI tasks: 12, My rank: 1
+Number of MPI tasks: 12, My rank: 3
+Number of MPI tasks: 12, My rank: 2
+Number of MPI tasks: 12, My rank: 0
+Number of MPI tasks: 12, My rank: 6
+Number of MPI tasks: 12, My rank: 11
+Number of MPI tasks: 12, My rank: 9
+Number of MPI tasks: 12, My rank: 10
+Number of MPI tasks: 12, My rank: 7
+Number of MPI tasks: 12, My rank: 8
+
+
+Rank[3]: Simulation completed in 13158 ms.
+Rank[1]: Simulation completed in 13166 ms.
+
+Rank[7]: Simulation completed in 13169 ms.
+
+Rank[5]: Simulation completed in 13158 ms.
+
+Rank[9]: Simulation completed in 13170 ms.
+
+Rank[2]: Simulation completed in 13159 ms.
+
+Rank[4]: Simulation completed in 13170 ms.
+
+Rank[10]: Simulation completed in 13175 ms.
+
+Rank[0]: Simulation completed in 13145 ms.
+
+Rank[6]: Simulation completed in 13179 ms.
+
+Rank[8]: Simulation completed in 13180 ms.
+
+Rank[11]: Simulation completed in 13183 ms.
+
+
+
+-------------------------- 16384 Boids Run ---------------------------
+
+
+Number of MPI tasks: 12, My rank: 4
+Number of MPI tasks: 12, My rank: 1
+Number of MPI tasks: 12, My rank: 0
+Number of MPI tasks: 12, My rank: 2
+Number of MPI tasks: 12, My rank: 3
+Number of MPI tasks: 12, My rank: 5
+Number of MPI tasks: 12, My rank: 7
+Number of MPI tasks: 12, My rank: 9
+Number of MPI tasks: 12, My rank: 8
+Number of MPI tasks: 12, My rank: 10
+Number of MPI tasks: 12, My rank: 11
+Number of MPI tasks: 12, My rank: 6
+
+Rank[3]: Simulation completed in 42395 ms.
+
+Rank[1]: Simulation completed in 42391 ms.
+
+Rank[5]: Simulation completed in 42394 ms.
+
+Rank[2]: Simulation completed in 42401 ms.
+
+Rank[10]: Simulation completed in 42398 ms.
+
+Rank[8]: Simulation completed in 42384 ms.
+
+Rank[4]: Simulation completed in 42402 ms.
+
+Rank[0]: Simulation completed in 42405 ms.
+
+Rank[9]: Simulation completed in 42395 ms.
+
+Rank[7]: Simulation completed in 42400 ms.
+
+Rank[6]: Simulation completed in 42406 ms.
+
+Rank[11]: Simulation completed in 42405 ms.

@@ -1,0 +1,314 @@
+Got 24 processors.
+/cm/shared/apps/sge/current/default/spool/node001/active_jobs/1376004.1/pe_hostfile
+Run: 4 Node 6 Cores 4 Threads
+
+
+---------------------------- 64 Boids Run ----------------------------
+
+
+Number of MPI tasks: 24, My rank: 1
+Number of MPI tasks: 24, My rank: 2
+Number of MPI tasks: 24, My rank: 4
+Number of MPI tasks: 24, My rank: 5
+Number of MPI tasks: 24, My rank: 0
+Number of MPI tasks: 24, My rank: 3
+Number of MPI tasks: 24, My rank: 20
+Number of MPI tasks: 24, My rank: 14
+Number of MPI tasks: 24, My rank: 6
+Number of MPI tasks: 24, My rank: 18
+Number of MPI tasks: 24, My rank: 22
+Number of MPI tasks: 24, My rank: 16
+Number of MPI tasks: 24, My rank: 10
+Number of MPI tasks: 24, My rank: 23
+Number of MPI tasks: 24, My rank: 17
+Number of MPI tasks: 24, My rank: 7
+Number of MPI tasks: 24, My rank: 19
+Number of MPI tasks: 24, My rank: 12
+Number of MPI tasks: 24, My rank: 8
+Number of MPI tasks: 24, My rank: 21
+Number of MPI tasks: 24, My rank: 13
+Number of MPI tasks: 24, My rank: 9
+Number of MPI tasks: 24, My rank: 15
+Number of MPI tasks: 24, My rank: 11
+
+Rank[7]: Simulation completed in 3878 ms.
+
+Rank[20]: Simulation completed in 3880 ms.
+
+Rank[11]: Simulation completed in 3879 ms.
+
+
+Rank[13]: Simulation completed in 3884 ms.
+
+Rank[21]: Simulation completed in 3881 ms.
+Rank[19]: Simulation completed in 3881 ms.
+
+
+Rank[22]: Simulation completed in 3882 ms.
+Rank[17]: Simulation completed in 3884 ms.
+
+Rank[23]: Simulation completed in 3882 ms.
+
+Rank[15]: Simulation completed in 3883 ms.
+
+Rank[16]: Simulation completed in 3882 ms.
+
+Rank[0]: Simulation completed in 3886 ms.
+
+Rank[2]: Simulation completed in 3886 ms.
+
+Rank[4]: Simulation completed in 3885 ms.
+
+
+Rank[1]: Simulation completed in 3883 ms.
+Rank[3]: Simulation completed in 3882 ms.
+
+Rank[14]: Simulation completed in 3886 ms.
+
+Rank[18]: Simulation completed in 3887 ms.
+
+Rank[12]: Simulation completed in 3889 ms.
+
+Rank[9]: Simulation completed in 3887 ms.
+
+Rank[6]: Simulation completed in 3888 ms.
+
+Rank[8]: Simulation completed in 3893 ms.
+
+Rank[10]: Simulation completed in 3891 ms.
+
+Rank[5]: Simulation completed in 3756 ms.
+
+
+
+--------------------------- 1024 Boids Run ---------------------------
+
+
+Number of MPI tasks: 24, My rank: 0
+Number of MPI tasks: 24, My rank: 5
+Number of MPI tasks: 24, My rank: 1
+Number of MPI tasks: 24, My rank: 2
+Number of MPI tasks: 24, My rank: 3
+Number of MPI tasks: 24, My rank: 4
+Number of MPI tasks: 24, My rank: 16
+Number of MPI tasks: 24, My rank: 6
+Number of MPI tasks: 24, My rank: 18
+Number of MPI tasks: 24, My rank: 13
+Number of MPI tasks: 24, My rank: 8
+Number of MPI tasks: 24, My rank: 14
+Number of MPI tasks: 24, My rank: 10
+Number of MPI tasks: 24, My rank: 15
+Number of MPI tasks: 24, My rank: 20
+Number of MPI tasks: 24, My rank: 11
+Number of MPI tasks: 24, My rank: 17
+Number of MPI tasks: 24, My rank: 22
+Number of MPI tasks: 24, My rank: 7
+Number of MPI tasks: 24, My rank: 12
+Number of MPI tasks: 24, My rank: 19
+Number of MPI tasks: 24, My rank: 9
+Number of MPI tasks: 24, My rank: 21
+Number of MPI tasks: 24, My rank: 23
+
+Rank[14]: Simulation completed in 5844 ms.
+
+Rank[22]: Simulation completed in 5846 ms.
+
+Rank[19]: Simulation completed in 5845 ms.
+
+Rank[13]: Simulation completed in 5845 ms.
+
+Rank[15]: Simulation completed in 5845 ms.
+
+Rank[21]: Simulation completed in 5847 ms.
+
+Rank[4]: Simulation completed in 5845 ms.
+
+
+Rank[8]: Simulation completed in 5844 ms.
+Rank[17]: Simulation completed in 5846 ms.
+
+Rank[16]: Simulation completed in 5846 ms.
+
+Rank[23]: Simulation completed in 5848 ms.
+
+Rank[20]: Simulation completed in 5848 ms.
+
+Rank[18]: Simulation completed in 5850 ms.
+
+Rank[2]: Simulation completed in 5852 ms.
+
+Rank[12]: Simulation completed in 5848 ms.
+
+Rank[1]: Simulation completed in 5852 ms.
+
+Rank[9]: Simulation completed in 5851 ms.
+
+Rank[0]: Simulation completed in 5857 ms.
+
+Rank[7]: Simulation completed in 5858 ms.
+
+Rank[5]: Simulation completed in 5855 ms.
+
+Rank[11]: Simulation completed in 5848 ms.
+
+Rank[3]: Simulation completed in 5813 ms.
+
+Rank[6]: Simulation completed in 5854 ms.
+
+Rank[10]: Simulation completed in 5861 ms.
+
+
+
+--------------------------- 4096 Boids Run ---------------------------
+
+
+Number of MPI tasks: 24, My rank: 4
+Number of MPI tasks: 24, My rank: 5
+Number of MPI tasks: 24, My rank: 0
+Number of MPI tasks: 24, My rank: 1
+Number of MPI tasks: 24, My rank: 2
+Number of MPI tasks: 24, My rank: 13
+Number of MPI tasks: 24, My rank: 20
+Number of MPI tasks: 24, My rank: 10
+Number of MPI tasks: 24, My rank: 22
+Number of MPI tasks: 24, My rank: 14
+Number of MPI tasks: 24, My rank: 18
+Number of MPI tasks: 24, My rank: 15
+Number of MPI tasks: 24, My rank: 19
+Number of MPI tasks: 24, My rank: 12
+Number of MPI tasks: 24, My rank: 21
+Number of MPI tasks: 24, My rank: 11
+Number of MPI tasks: 24, My rank: 6
+Number of MPI tasks: 24, My rank: 9
+Number of MPI tasks: 24, My rank: 16
+Number of MPI tasks: 24, My rank: 23
+Number of MPI tasks: 24, My rank: 8
+Number of MPI tasks: 24, My rank: 17
+Number of MPI tasks: 24, My rank: 7
+Number of MPI tasks: 24, My rank: 3
+
+Rank[2]: Simulation completed in 10147 ms.
+
+Rank[4]: Simulation completed in 10153 ms.
+
+
+Rank[21]: Simulation completed in 10146 ms.
+
+
+
+Rank[15]: Simulation completed in 10154 ms.
+Rank[22]: Simulation completed in 10147 ms.
+Rank[16]: Simulation completed in 10155 ms.
+Rank[13]: Simulation completed in 10154 ms.
+
+Rank[10]: Simulation completed in 10150 ms.
+
+Rank[19]: Simulation completed in 10148 ms.
+
+Rank[20]: Simulation completed in 10148 ms.
+
+Rank[14]: Simulation completed in 10155 ms.
+
+Rank[5]: Simulation completed in 10133 ms.
+
+Rank[17]: Simulation completed in 10158 ms.
+
+Rank[23]: Simulation completed in 10150 ms.
+
+Rank[0]: Simulation completed in 10151 ms.
+
+Rank[12]: Simulation completed in 10160 ms.
+
+Rank[1]: Simulation completed in 10157 ms.
+
+Rank[7]: Simulation completed in 10153 ms.
+
+Rank[18]: Simulation completed in 10154 ms.
+
+Rank[6]: Simulation completed in 10156 ms.
+
+Rank[11]: Simulation completed in 10164 ms.
+
+Rank[8]: Simulation completed in 10155 ms.
+
+Rank[3]: Simulation completed in 10165 ms.
+
+Rank[9]: Simulation completed in 10160 ms.
+
+
+
+-------------------------- 16384 Boids Run ---------------------------
+
+
+Number of MPI tasks: 24, My rank: 2
+Number of MPI tasks: 24, My rank: 1
+Number of MPI tasks: 24, My rank: 3
+Number of MPI tasks: 24, My rank: 4
+Number of MPI tasks: 24, My rank: 10
+Number of MPI tasks: 24, My rank: 19
+Number of MPI tasks: 24, My rank: 12
+Number of MPI tasks: 24, My rank: 5
+Number of MPI tasks: 24, My rank: 7
+Number of MPI tasks: 24, My rank: 23
+Number of MPI tasks: 24, My rank: 6
+Number of MPI tasks: 24, My rank: 22
+Number of MPI tasks: 24, My rank: 13
+Number of MPI tasks: 24, My rank: 9
+Number of MPI tasks: 24, My rank: 18
+Number of MPI tasks: 24, My rank: 17
+Number of MPI tasks: 24, My rank: 11
+Number of MPI tasks: 24, My rank: 21
+Number of MPI tasks: 24, My rank: 15
+Number of MPI tasks: 24, My rank: 8
+Number of MPI tasks: 24, My rank: 20
+Number of MPI tasks: 24, My rank: 14
+Number of MPI tasks: 24, My rank: 16
+Number of MPI tasks: 24, My rank: 0
+
+Rank[2]: Simulation completed in 28436 ms.
+
+Rank[10]: Simulation completed in 28446 ms.
+
+Rank[22]: Simulation completed in 28452 ms.
+
+Rank[19]: Simulation completed in 28444 ms.
+
+Rank[15]: Simulation completed in 28450 ms.
+
+
+Rank[8]: Simulation completed in 28449 ms.
+Rank[20]: Simulation completed in 28455 ms.
+
+Rank[21]: Simulation completed in 28452 ms.
+
+Rank[13]: Simulation completed in 28453 ms.
+
+Rank[16]: Simulation completed in 28442 ms.
+
+Rank[14]: Simulation completed in 28455 ms.
+
+Rank[7]: Simulation completed in 28452 ms.
+
+Rank[4]: Simulation completed in 28458 ms.
+
+Rank[11]: Simulation completed in 28451 ms.
+
+
+Rank[1]: Simulation completed in 28449 ms.
+Rank[3]: Simulation completed in 28458 ms.
+
+Rank[23]: Simulation completed in 28458 ms.
+
+Rank[17]: Simulation completed in 28457 ms.
+
+Rank[18]: Simulation completed in 28455 ms.
+
+Rank[0]: Simulation completed in 28446 ms.
+
+Rank[12]: Simulation completed in 28460 ms.
+
+Rank[6]: Simulation completed in 28459 ms.
+
+Rank[5]: Simulation completed in 28459 ms.
+
+Rank[9]: Simulation completed in 28459 ms.
